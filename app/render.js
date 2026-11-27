@@ -1,7 +1,7 @@
 // Rendering: turns the filtered list into the page. Every control on the
 // page is wired here, and every card shows the same facts — product, store,
 // sale price, usual price, discount, store link and check time.
-import { DEALS, COMPARE, CHECKED_NOTE } from "./deals.js";
+import { DEALS, COMPARE, CHECKED_NOTE, STORES } from "./deals.js";
 import { discountPct, saved, money, verdict, checkLabel, applyFilters } from "./filters.js";
 
 function esc(s) {
@@ -47,7 +47,7 @@ export function renderBoard(root, state) {
     <p class="sub">Every deal on this board was price-checked at its store or in a deals source that names the store. No inflated “was” prices, no dead links — and an honest verdict on whether it is really a deal.</p>
     <div class="stats">
       <div><strong>${DEALS.length}</strong><span>checked deals</span></div>
-      <div><strong>5</strong><span>stores</span></div>
+      <div><strong>${STORES.length - 1}</strong><span>stores</span></div>
       <div><strong>-${maxPct}%</strong><span>deepest cut</span></div>
       <div><strong>${door}</strong><span>doorbusters (50%+ off)</span></div>
       <div><strong>${money(totalSaved)}</strong><span>total saving on the board</span></div>
@@ -83,8 +83,8 @@ export function renderBoard(root, state) {
     <p>Before you buy, check the price elsewhere. Four products on this board are on sale at more than one store — here is who is actually cheapest.</p>
     ${COMPARE.map(compareTable).join("")}
   </section>
-  <footer><p><strong>How this board is checked.</strong> Each deal was read at its store or in a deals source that names the store, on the date shown on its card. “Was” is the store's own comparison price as the source reported it, and the % off is worked out from the two prices — never typed in by hand. Prices move during Black Friday, so confirm at checkout. Deals sources: The Shortcut (Fri 27 Nov), TradingView / Benzinga (Fri 27 Nov), The Financial (Fri 27 Nov), Popular Science Amazon roundup (Mon 24 Nov, same Nov 19–30 sale).</p>
-  <p>Black Friday Radar is an independent deal board, not affiliated with Amazon, Best Buy, Walmart, Target or Newegg.</p></footer>`;
+  <footer><p><strong>How this board is checked.</strong> Each deal was read at its store or in a deals source that names the store, on the date shown on its card. “Was” is the store's own comparison price as the source reported it, and the % off is worked out from the two prices — never typed in by hand. Prices move during Black Friday, so confirm at checkout. Deals sources: The Shortcut (Fri 27 Nov), TradingView / Benzinga (Fri 27 Nov), The Financial (Fri 27 Nov), Popular Science Amazon roundup (Mon 24 Nov, same Nov 19–30 sale), BuyVia Costco ad scan (Fri 27 Nov), MacPrices + The Street on Target (Fri 27 Nov) — new deals added and prices re-checked Sat 28 Nov.</p>
+  <p>Black Friday Radar is an independent deal board, not affiliated with Amazon, Best Buy, Walmart, Target, Newegg or Costco.</p></footer>`;
   const grid = root.querySelector("#grid");
   const count = root.querySelector("#count");
   grid.innerHTML = list.length ? list.map(dealCard).join("") : `<p class="empty">No deals match that search. Try clearing a filter — the board holds ${DEALS.length} checked deals.</p>`;

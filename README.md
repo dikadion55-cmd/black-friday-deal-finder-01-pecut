@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/black-friday-deal-finder-01/dikadion55-cmd/black-friday-deal-finder-01-pecut/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 [![reward](https://make.fun/badge/black-friday-deal-finder-01/dikadion55-cmd/black-friday-deal-finder-01-pecut/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
-Black Friday Radar 2026 — a deal finder with 39 real Black Friday and Cyber Monday deals, each price-checked at its store (or in a deals source that names the store) on 27 Nov 2026, with search and filters by category, store and discount, sorting, an honest "is it really a deal" verdict on every card, and same-product price comparison across stores.
+Black Friday Radar 2026 — a deal finder with 62 real Black Friday and Cyber Monday deals, each price-checked at its store (or in a deals source that names the store) on 27–28 Nov 2026, with search and filters by category, store and discount, sorting, an honest "is it really a deal" verdict on every card, and same-product price comparison across stores.
 
 ## Run it
 
